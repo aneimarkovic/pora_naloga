@@ -1,27 +1,27 @@
 ### PREDNOSTI:
-- HITROST: tezke operacije so implementirane v c++ (jedro)
+- HITROST: težke operacije so implementirane v c++ (jedro)
 - Zastonj
 - multiplatformnost (Android, IOS, Windows, Linux, macOS)
 - Preprostost za uporabo
 - Deluje brez povezave 
 ### SLABOSTI: 
-- Slabsa dokumentacija (manj primerov uporabe)
-- Nekateri navajajo kot slabost prevelika podobnos MapBox (Osebno mnenje)
+- Slabša dokumentacija (manj primerov uporabe)
+- Nekateri navajajo kot slabost prevelika podobnost MapBox (Osebno mnenje)
 ### LICENCA:
 **BSD 2-Clause License**
 #### Kaj lahko delamo z kodo: 
-- Uporabljas
-- Spreminjas
-- Prodajas
-- Zapres kodo
+- Uporabljaš
+- Spreminjaš
+- Prodajaš
+- Zapreš kodo
 #### Pogoji:
-- Navesti obvestilo o avtorskih pravicah (pri deljenju moras vkljuciti v dokumentacijo)
+- Navesti obvestilo o avtorskih pravicah (pri deljenju moras vključiti v dokumentacijo)
 #### KOT JE (AS IS)
-- Nimamo jamstva da bo delalo kot treba za nas primer
+- Nimamo jamstva da bo delalo kot treba za naš primer.
 
 ![license simplified](images/license_simplified.png)
-### STEVILO UPORABNIKOV:
-Uporablja se v aplikacijah na [povezavi](https://madewithmaplibre.com/showcase) navedeno 78 "vecjih" oz bolj znanih projektov oz. uporabnikov:
+### ŠTEVILO UPORABNIKOV:
+Uporablja se v aplikacijah na [povezavi](https://madewithmaplibre.com/showcase) navedeno 78 "večjih" bolj znanih projektov oz. uporabnikov:
 - Instagram Discovery (Deljenje lokacije znotraj Instagrama)
 - Facebook (Lokacije poslovnih subjektov)
 - Microsoft (Bing Maps)
@@ -29,21 +29,21 @@ Uporablja se v aplikacijah na [povezavi](https://madewithmaplibre.com/showcase) 
 - Dhl 
 - Lyft
 - AccuWeather
-### PROSTORSKA IN CASOVNA ZAHTEVNOST: 
+### PROSTORSKA IN ČASOVNA ZAHTEVNOST: 
 #### Prostorska: 
-5-10MB za samo knjiznico, kasneje pa odvisno od, zemljevida in števila elementov na zemljevidu.  
-#### Casovna:
-O(n) za prikaz, kjer je n stevilo elementov. Elementi se prikazujejo z pomocjo OpenGL ali Vulkan.
-### VZDRZEVANJE: 
-Vzdrzevanje projekta je aktivno zadnji komit je bil izveden 9.12.2025:
-![last commit](images/last_commit.png)
-Na projektu, sodelujejo tako samosotjni razvijalci, kot razvijalci iz podjetij (AWS, Microsoft...), ki so prav tako sponzorji in omogočajo t.i. nagrade (Bounties):
-![sponsors](images/sponsors.png)
-Pri maplibre navajajo, da naj bi število clanov oz. razvijalcev preseglo 1000, kar se lahko porazdeli med različne platforme in tehnologije.
+5-10MB za samo knjiznico, kasneje je odvisno od, zemljevida in števila elementov na zemljevidu.  
+#### Časovna:
+O(n) za prikaz, kjer je n stevilo elementov. Elementi se prikazujejo z pomočjo OpenGL ali Vulkan.
+### VZDRŽEVANJE: 
+VzdrŽevanje projekta je aktivno zadnji komit je bil izveden 9.12.2025:
+![last commit](images/last_commit.png)\
+Na projektu, sodelujejo tako samostojni razvijalci, kot razvijalci iz podjetij (AWS, Microsoft...), ki so prav tako sponzorji in omogočajo t.i. nagrade (Bounties):
+![sponsors](images/sponsors.png)\
+Pri maplibre navajajo, da naj bi število članov oz. razvijalcev preseglo 1000, kar se lahko porazdeli med različne platforme in tehnologije.
 ![number of members](images/number_of_devs.png)
 ### PRIMERI UPORABE
 **Priprava podatkov:**\
-Podatki so najprej bili kot geojson razdeljeni po obcinah (212 datotek, skupna velikost 13GB) z orodjem tippecanoe "zgradimo" .mbtiles datoteko (specificiramo standard, maxZoom, minZoom), ki predsatvlja podatke na zemljevidu v posameznem tilu. Da ne nalozimo 1.2GB podatkov v ram si lahko pripravimo "server", ki nam izvaja querye na podlagi tega, kje na zemljevidu se nahajamo. \
+Podatki so najprej bili kot geojson razdeljeni po občinah (212 datotek, skupna velikost 13GB) z orodjem tippecanoe "zgradimo" .mbtiles datoteko (specificiramo sistem (EPSG4258), maxZoom, minZoom), ki predstavlja podatke na zemljevidu v posameznem tilu. Da ne naložimo 1.2GB podatkov v ram si lahko pripravimo "server", ki nam izvaja querye na podlagi tega, kje na zemljevidu se nahajamo. \
 **Testiranje podatkov:** \
 Z orodjem QGIS lahko odpremo in preverimo datoteko .mbtiles
 ![Zoome out](images/QGIS_zoomed_out.png)
@@ -143,8 +143,8 @@ Specifikacija izgleda mape (style) v json formatu
         //Disable rotation
         mapLibreMap.uiSettings.isRotateGesturesEnabled = false
 ```
-![map on start](map_on_start.png)
-![Map on start zoomed out](images/zoom_out.png)
+![map on start](images/map_on_start.png)
+![Map on start zoomed out](images/zoom_out.png)\
 Dodajanje novega layerja in vira podatkov (kontejner za geometrijo), ki bo zapolnil parcelo.
 ``` kotlin
         val selectionSourceIndex = "selected-plot-source"
@@ -180,7 +180,7 @@ Primer klika in postavljanja Marker-ja na zemljevid:
             mapLibreMap.addMarker(markerOptions)
         true}
 ```
-![Example of a marker](images/marker_example.png)
+![Example of a marker](images/marker_example.png)\
 Primer pridobivanja podatkov o parceli in barvanje njene prostornine
 ``` kotlin
         mapLibreMap.addOnMapClickListener { latLng ->
