@@ -1,5 +1,8 @@
+# MapLibreNative
+### Zakaj MapLibre native
+Ker je zemljevid osrednji element naše aplikacije, bi bila uporaba komercialnih ponudnikov nesmiselna. Z rastjo števila uporabnikov bi nastali nezaželjeni (in nepotrebni) stroški infrastrukture. Zraven tega bi uporaba večjih ponudnikov lahko vodila v odvisnost od ekosistema posameznega ponudnika, zaradi česar bi kasnejša menjava platforme bila otežena.
 ### PREDNOSTI:
-- HITROST: težke operacije so implementirane v c++ (jedro)
+- Hitrost: težke operacije so implementirane v c++ (jedro)
 - Zastonj
 - multiplatformnost (Android, IOS, Windows, Linux, macOS)
 - Preprostost za uporabo
@@ -35,7 +38,7 @@ Uporablja se v aplikacijah na [povezavi](https://madewithmaplibre.com/showcase) 
 #### Časovna:
 O(n) za prikaz, kjer je n stevilo elementov. Elementi se prikazujejo z pomočjo OpenGL ali Vulkan.
 ### VZDRŽEVANJE: 
-VzdrŽevanje projekta je aktivno zadnji komit je bil izveden 9.12.2025:
+Vzdrževanje projekta je aktivno zadnji komit je bil izveden 9.12.2025:
 ![last commit](images/last_commit.png)\
 Na projektu, sodelujejo tako samostojni razvijalci, kot razvijalci iz podjetij (AWS, Microsoft...), ki so prav tako sponzorji in omogočajo t.i. nagrade (Bounties):
 ![sponsors](images/sponsors.png)\
